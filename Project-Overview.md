@@ -30,7 +30,7 @@ The _post_ method is used to get start and destination coordinates from the webb
 **Define Cluster:**
 ![](http://i.imgur.com/O5t1z9Z.jpg)
 
-The _GraphhopperHelper_ gets the start and endpoints an calculates the waypoints.
+The _GraphhopperHelper_ gets the start and endpoints and calculates the fastest waypoints.
 
 The _index_ html contains the map with some additional information of start points, destination points, method and click counter. The map is used to define the the start and destination points by clicking on it and get the route and fire spots back.
 
