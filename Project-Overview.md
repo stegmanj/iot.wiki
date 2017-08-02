@@ -19,7 +19,7 @@ To try the demo, the user has to run the class _BackEnd_ and then afterwards ope
 
 As already mentioned before, the user can test the project by inserting routes. The user should select different routes (long and short) in different areas (close to forest and in cities) to ultimately see the difference and the fire notifications.
 
-## Major classes and functions of this project
+## Major Classes and Functions
 
 The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file. _BackEnd_ includes two main functions that are used for the Grid Calculation. Firstly, `distanceInKm` calculates the distance between the two coordinates (by their Longitude and Latitude) which are needed to separate the map into commensurate cluster. Secondly, with `calculateCluster` the output of `distanceInKm` (horizontal maximum length) is used to divide the map into their clusters. Further `calculateCluster` sorts the fires into the right cluster.
 
