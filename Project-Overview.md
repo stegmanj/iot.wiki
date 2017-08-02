@@ -1,8 +1,3 @@
-Startpunkt und wo er anfangen muss im Code zu gucken
-Zu wichtigsten Bestandteilen Verbindungen herstellen (Einlesen, Verarbeiten, Senden)
-CSV Daten
-Lizenzen
-
 # Project Title
 
 This file contains an overview of the Code of "Notifires" - a startup that offers personalized routing with fire notifications.
@@ -43,43 +38,29 @@ The _index_ html contains the map with some additional information of start poin
 
 ![](http://i.imgur.com/cElHbNX.jpg)
 
-Dropwizard - The web framework used
-Maven - Dependency Management
-ROME - Used to generate RSS Feeds
-Contributing
+### Authors
 
-Please read CONTRIBUTING.md for details on our code of conduct, and the process for submitting pull requests to us.
+* Brede, Niklas
+* Emde, Markus
+* Hofer, Lukas
+* Neuberger, Oliver
+* Stegmann, Jannis
+* Wang, Eric
 
-Versioning
+### License
 
-We use SemVer for versioning. For the versions available, see the tags on this repository.
+Copyright [2017] [Niklas Brede, Markus Emde, Lukas Hofer, Oliver Neuberger, Jannis Stegmann, Eric Wang]
 
-Authors
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
 
-Billie Thompson - Initial work - PurpleBooth
-See also the list of contributors who participated in this project.
+    http://www.apache.org/licenses/LICENSE-2.0
 
-License
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
-This project is licensed under the MIT License - see the LICENSE.md file for details
-
-Acknowledgments
-
-Hat tip to anyone who's code was used
-Inspiration
-etc
-
-Simple Apache Spark Examples
-=============
-
-Requirements
-======
-To build, you need 
-
-* Java 8 or higher 
-* Maven 3 or higher (http://maven.apache.org/)
-
-Setup
-======
-Before cloning this repository, be sure to enable automatic conversion of CRLF/LF on your machine using "git config --global core.autocrlf input". For more information, please  refer to http://help.github.com/dealing-with-lineendings/
 
