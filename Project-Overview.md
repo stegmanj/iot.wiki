@@ -34,6 +34,8 @@ The _post_ method is used to get start and destination coordinates from the webb
 
 ## Architecture
 
+
+
 Dropwizard - The web framework used
 Maven - Dependency Management
 ROME - Used to generate RSS Feeds
