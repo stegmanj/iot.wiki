@@ -23,7 +23,7 @@ As already mentioned before, the user can test the project by inserting routes. 
 
 The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file. _BackEnd_ includes two main functions that are used for the Grid Calculation. Firstly, `distanceInKm` calculates the distance between the two coordinates (by their Longitude and Latitude) which are needed to separate the map into commensurate cluster. Secondly, with `calculateCluster` the output of `distanceInKm` (horizontal maximum length) is used to divide the map into their clusters. Further `calculateCluster` sorts the fires into the right cluster.
 
-A JavaPairRDD uses `calculateCluster` to sort the coordinates into a cluster and map it to the hectare of the forest fire to know how big the fire is. By using ClusterID the fires in the same cluster gets reduced to the cluster.
+A JavaPairRDD uses `calculateCluster` to sort the coordinates into a cluster and map it to the hectare of the forest fire to know how big the fire is. By defining ClusterID's the fires within the same cluster may then be reduced together as one single cluster output to simply the fire detection algorithm. 
 
 The _post_ method is used to get the start and destination coordinates from the web browser in a json. The json gets converted into a gson to process it in java. In the post method `bestPath` is called (which is in the _GarphopperHelper_ class) to find out which coordinates of the route is in a danger / fire Cluster. Finally, the gson gets converted to a json which then gets sent back to the web browser to display the results. 
 
