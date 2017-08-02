@@ -4,11 +4,11 @@ This file contains an overview of the Code for "Notifires", which is a startup t
 
 The lectures from the "Data Analytics in an Internet of Things Context" covered a range of knowledge and materials in terms of Big data and Internet of Things (IoT) solutions. Also, example projects were demonstrated in class on the development of WhatsApp (with Kafka) and the Co2 pollution of car models (with Kafka and Spark).
 
-By going through the lectures and demonstrations done in class students were able to use these contents in order to adapt to use cases created by them in groups as a class project. Notifires is the solution developed in this project, which allows the user on the one hand to insert routes and on the other hand to see danger information of forest fires and how big they are.
+By going through the lectures and demonstrations done in class students were able to use these contents in order to adapt to use cases created by them in groups as a class project. In our case, Notifires is the solution developed for our use case project, which allows the user on the one hand to insert routes and on the other hand to see whether or not the inserted routes is safe. This can be seen through the information of forest fires and how big they are.
 
 ## Getting Started
 
-To try the demo the user has to run the class _BackEnd_ and afterwards run the Website including the map by run localhost:4567 in the Browser. Thereby the user can click two points on the map (they have to be on streets) to see if there is fire on the route.
+To try the demo, the user has to run the class _BackEnd_ and then afterwards open the Website including the map by typing localhost:4567 in the Browser. Looking at the webpage, the user may then click two points on the map (the selected points has to be streets on the map) in order to see if there is fire danger on the route.
 
 ## Prerequisites
 
@@ -17,22 +17,22 @@ To try the demo the user has to run the class _BackEnd_ and afterwards run the W
 
 ## Test the project
 
-As already explained the user can test the project by insert routes. The user should different routes (long and short) in different areas (Close to forest and in cities) to see the difference and the fire notifications.
+As already mentioned before, the user can test the project by inserting routes. The user should select different routes (long and short) in different areas (close to forest and in cities) to ultimately see the difference and the fire notifications.
 
 ## Major classes and functions of this project
 
-The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file. _BackEnd_ includes two main functions that are used for the Grid Calculation. First `distanceInKm` calculates the distance of two coordinates - by commiting Longitude and Latitude of the coordinates - that are needed to seperate the map into commensurate cluster. Second with `calculateCluster` the output of `distanceInKm` (horizontal maximum length) is used to divide the map into the cluster. Further `calculateCluster` sorts the fires into the right cluster.
+The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file. _BackEnd_ includes two main functions that are used for the Grid Calculation. Firstly, `distanceInKm` calculates the distance between the two coordinates (by their Longitude and Latitude) which are needed to separate the map into commensurate cluster. Secondly, with `calculateCluster` the output of `distanceInKm` (horizontal maximum length) is used to divide the map into their clusters. Further `calculateCluster` sorts the fires into the right cluster.
 
-A JavaPairRDD uses `calculateCluster` to sort the coordinates into a Cluster and map the Cluster to the hectare of the forest fire to know how big the fire is. By using the the ClusterID the fires in the same cluster get reduced to the cluster.
+A JavaPairRDD uses `calculateCluster` to sort the coordinates into a cluster and map it to the hectare of the forest fire to know how big the fire is. By using ClusterID the fires in the same cluster gets reduced to the cluster.
 
-The _post_ method is used to get start and destination coordinates from the webbrowser in a json. The json gets converted into a gson to process it in java. In the post method `bestPath` is called (which is in the _GarphopperHelper_ class) to find out which coordinates of the route are in a danger / fire Cluster. Finalley the gson gets back converted to a json and gets send back to the webbrwoser.
+The _post_ method is used to get the start and destination coordinates from the web browser in a json. The json gets converted into a gson to process it in java. In the post method `bestPath` is called (which is in the _GarphopperHelper_ class) to find out which coordinates of the route is in a danger / fire Cluster. Finally, the gson gets converted to a json which then gets sent back to the web browser to display the results. 
 
 **Define Cluster:**
 ![](http://i.imgur.com/O5t1z9Z.jpg)
 
-The _GraphhopperHelper_ gets the start and endpoints and calculates the fastest waypoints.
+The _GraphhopperHelper_ gets the start and endpoints and calculates to find the fastest way points.
 
-The _index_ html contains the map with some additional information of start points, destination points, method and click counter. The map is used to define the the start and destination points by clicking on it and get the route and fire spots back.
+The _index_ html contains the map with some additional information of start points, destination points, method and click counter to track what the user had inputted. The map is used to define the the start and destination points by clicking on it and gets the route and fire spots back.
 
 ## Architecture
 
