@@ -30,7 +30,7 @@ The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class
 
 A JavaPairRDD uses `calculateCluster` to sort the coordinates into a Cluster and map the Cluster to the hectare of the forest fire to know how big the fire is. By using the the ClusterID the fires in the same cluster get reduced to the cluster.
 
-
+The _post_ method is used to get start and destination coordinates from the webbrowser in a json. The json gets converted into a gson to process it in java. In the post method `bestPath` is called (which is in the _GarphopperHelper_ class) to find out which coordinates of the route are in a danger / fire Cluster. Finalley the gson gets back converted to a json and gets send back to the webbrwoser. 
 
 ## Architecture
 
