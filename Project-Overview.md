@@ -1,10 +1,10 @@
 # Project Title
 
-This file contains an overview of the Code of "Notifires" - a startup that offers personalized routing with fire notifications.
+This file contains an overview of the Code for "Notifires", which is a startup that offers personalized routing with fire notifications.
 
-The lecture "Data Analytics in an Internet of Things Context" covers contents in terms of Big data and Internet of Thiings (IoT) solutions. Example projects were the development of WhatsApp with Kafka and the Co2 pollution of car models with Kafka and Spark.
+The lectures from the "Data Analytics in an Internet of Things Context" covered a range of knowledge and materials in terms of Big data and Internet of Things (IoT) solutions. Also, example projects were demonstrated in class on the development of WhatsApp (with Kafka) and the Co2 pollution of car models (with Kafka and Spark).
 
-The learned contents were adapt to use cases invented by student groups. Notifires is the solution developed in this project, which allows the user on the one hand to insert routes and on the other hand to see danger information of forest fires and how big they are.
+By going through the lectures and demonstrations done in class students were able to use these contents in order to adapt to use cases created by them in groups as a class project. Notifires is the solution developed in this project, which allows the user on the one hand to insert routes and on the other hand to see danger information of forest fires and how big they are.
 
 ## Getting Started
 
