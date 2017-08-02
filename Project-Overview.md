@@ -1,4 +1,4 @@
-# Project Title
+# NotiFires
 
 This file contains an overview of the Code for "Notifires", which is a startup that offers personalized routing with fire notifications.
 
