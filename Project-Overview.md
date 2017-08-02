@@ -13,7 +13,7 @@ The learned contents were adapt to use cases invented by student groups. Notifir
 
 ## Getting Started
 
-To try the demo the user has to run the class _CountExample2_ and afterwards run the Website including the map by run localhost:4567 in the Browser. Thereby the user can click two points on the map (they have to be on streets) to see if there is fire on the route.
+To try the demo the user has to run the class _BackEnd_ and afterwards run the Website including the map by run localhost:4567 in the Browser. Thereby the user can click two points on the map (they have to be on streets) to see if there is fire on the route.
 
 ## Prerequisites
 
@@ -26,7 +26,7 @@ As already explained the user can test the project by insert routes. The user sh
 
 ## Major classes and functions of this project
 
-
+The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file.
 
 Dropwizard - The web framework used
 Maven - Dependency Management
