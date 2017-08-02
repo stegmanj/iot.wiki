@@ -34,7 +34,7 @@ The _post_ method is used to get start and destination coordinates from the webb
 
 ## Architecture
 
-![http://imgur.com/cElHbNX](http://imgur.com/cElHbNX)
+![](http://i.imgur.com/cElHbNX.jpg)
 
 Dropwizard - The web framework used
 Maven - Dependency Management
