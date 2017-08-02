@@ -26,7 +26,13 @@ As already explained the user can test the project by insert routes. The user sh
 
 ## Major classes and functions of this project
 
-The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file.
+The core functions for routing are in _BackEnd_ class, _GraphhopperHelper_ class and the _index_ html file. _BackEnd_ includes two main functions that are used for the Grid Calculation. First `distanceInKm` calculates the distance of two coordinates - by commiting Longitude and Latitude of the coordinates - that are needed to seperate the map into commensurate cluster. Second with `calculateCluster` the output of `distanceInKm` (horizontal maximum length) is used to divide the map into the cluster. Further `calculateCluster` sorts the fires into the right cluster.
+
+A JavaPairRDD uses `calculateCluster` to sort the coordinates into a Cluster and map the Cluster to the hectare of the forest fire to know how big the fire is. By using the the ClusterID the fires in the same cluster get reduced to the cluster.
+
+
+
+## Architecture
 
 Dropwizard - The web framework used
 Maven - Dependency Management
