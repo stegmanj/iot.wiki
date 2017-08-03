@@ -34,6 +34,15 @@ The _GraphhopperHelper_ gets the start and endpoints and calculates to find the 
 
 The _index_ html contains the map with some additional information of start points, destination points, method and click counter to track what the user had inputted. The map is used to define the the start and destination points by clicking on it and gets the route and fire spots back.
 
+## Example .CSV
+
+FIRE_ID,LATITUDE,LONGITUDE,IGN_DATE,SIZE_HA,OBJECTID
+122,49.1470,-121.3056,20170521000000,0.300,1
+195,49.8141,-121.4566,20170530000000,0.009,2
+368,49.3832,-121.3164,20170624000000,0.009,3
+
+Relevant Columns for evaluation are: LATITUDE,LONGITUDE and SIZE_HA
+
 ## Architecture
 
 ![](http://i.imgur.com/cElHbNX.jpg)
