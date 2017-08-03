@@ -10,7 +10,7 @@ By going through the lectures and demonstrations done in class students were abl
 
 Step 1: Download the [map of british columbia](https://drive.google.com/drive/folders/0BxNP1JcmjZdSZVpjZzJrN1RabHM?usp=sharing) and insert it into your eclipse workspace folder (src\main\resources)
 
-To try the demo, the user has to run the class _BackEnd_ and then afterwards open the Website including the map by typing localhost:4567 in the Browser. Looking at the webpage, the user may then click two points on the map (the selected points has to be streets on the map) in order to see if there is fire danger on the route.
+Step 2: To try the demo, the user has to run the class _BackEnd_ and then afterwards open the Website including the map by typing localhost:4567 in the Browser. Looking at the webpage, the user may then click two points on the map (the selected points has to be streets on the map) in order to see if there is fire danger on the route.
 
 ## Prerequisites
 
